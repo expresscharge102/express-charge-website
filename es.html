@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Transporte B2B urgente y dedicado por carretera en Europa. Mercedes-Benz Vito, seguimiento GPS y soluciones para 1 a 10 palés.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://expresscharge.ro/es">
+  <link rel="alternate" hreflang="en" href="https://expresscharge.ro/">
+  <link rel="alternate" hreflang="ro" href="https://expresscharge.ro/ro">
+  <link rel="alternate" hreflang="de" href="https://expresscharge.ro/de">
+  <link rel="alternate" hreflang="fr" href="https://expresscharge.ro/fr">
+  <link rel="alternate" hreflang="es" href="https://expresscharge.ro/es">
+  <link rel="alternate" hreflang="x-default" href="https://expresscharge.ro/">
+  <title>EXPRESS CHARGE SRL | Transporte exprés y dedicado en Europa</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EXPRESS CHARGE SRL">
+  <meta property="og:title" content="EXPRESS CHARGE SRL | Transporte exprés y dedicado en Europa">
+  <meta property="og:description" content="Transporte B2B urgente y dedicado por carretera en Europa. Mercedes-Benz Vito, seguimiento GPS y soluciones para 1 a 10 palés.">
+  <meta property="og:url" content="https://expresscharge.ro/es">
+  <meta property="og:image" content="https://expresscharge.ro/images/about-van.jpg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EXPRESS CHARGE SRL | Transporte exprés y dedicado en Europa">
+  <meta name="twitter:description" content="Transporte B2B urgente y dedicado por carretera en Europa. Mercedes-Benz Vito, seguimiento GPS y soluciones para 1 a 10 palés.">
+  <meta name="twitter:image" content="https://expresscharge.ro/images/about-van.jpg">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="preload" href="/images/hero-van.jpg" as="image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "EXPRESS CHARGE SRL",
+    "url": "https://expresscharge.ro/",
+    "logo": "https://expresscharge.ro/images/logo.png",
+    "description": "European express road transport, dedicated transport and freight forwarding services.",
+    "foundingDate": "2013",
+    "telephone": "+40 735 977 252",
+    "email": "office@expresscharge.ro",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Strada Martisor 32",
+      "addressLocality": "Domnesti",
+      "addressRegion": "Ilfov",
+      "postalCode": "077090",
+      "addressCountry": "RO"
+    },
+    "areaServed": "Europe",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+40 735 977 252",
+        "email": "transport@expresscharge.ro",
+        "contactType": "transport enquiries",
+        "areaServed": "Europe",
+        "availableLanguage": ["English", "Romanian"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+40 735 977 252",
+        "email": "office@expresscharge.ro",
+        "contactType": "administrative enquiries",
+        "areaServed": "Europe",
+        "availableLanguage": ["English", "Romanian"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+34 612 418 977",
+        "contactType": "transport enquiries",
+        "areaServed": "ES"
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><img src="/images/logo.png" alt="Express Charge logo"></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+    <a href="#home" data-i18n="home">Inicio</a>
+    <a href="#about" data-i18n="about">Nosotros</a>
+    <a href="#services" data-i18n="services">Servicios</a>
+    <a href="#fleet" data-i18n="fleetNav">Flota</a>
+    <a href="#coverage" data-i18n="coverage">Cobertura</a>
+    <a href="#partners" data-i18n="partners">Colaboradores</a>
+    <a href="#contact" data-i18n="contact">Contacto</a>
+  </nav>
+  <div class="header-actions">
+    <details class="language-menu"><summary aria-label="Elegir idioma">ES ▾</summary><div class="language-options"><a href="/" lang="en" hreflang="en">English</a><a href="/ro" lang="ro" hreflang="ro">Română</a><a href="/de" lang="de" hreflang="de">Deutsch</a><a href="/fr" lang="fr" hreflang="fr">Français</a><a href="/es" lang="es" hreflang="es" aria-current="page">Español</a></div></details>
+    <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero section-dark">
+  <div class="hero-bg" role="img" aria-label="Ilustración de transporte Express Charge"></div>
+  <div class="container hero-content">
+    <p class="eyebrow" data-i18n="heroEye">LOGÍSTICA EXPRÉS EUROPEA</p>
+    <h1><span data-i18n="heroTitle1">Carga urgente. Transporte dedicado.</span><br><strong data-i18n="heroTitle2">En toda Europa.</strong></h1>
+    <p class="lead" data-i18n="heroLead">Transporte urgente por carretera y soluciones de gestión logística para envíos urgentes, dedicados y planificados de 1 a 10 palés.</p>
+    <div class="button-row">
+      <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button>
+      <a class="btn btn-outline hero-call" href="tel:+34612418977" data-i18n="urgentCall">Llamar a tráfico</a>
+      <a class="btn btn-whatsapp" href="https://wa.me/40735977252?text=Hello%20Express%20Charge%2C%20I%20would%20like%20a%20transport%20quotation." target="_blank" rel="noopener" data-i18n="whatsapp">Tráfico por WhatsApp</a>
+    </div>
+    <ul class="hero-proof"><li data-i18n="proof1">Transporte directo y dedicado</li><li data-i18n="proof2">Seguimiento GPS</li><li data-i18n="proof3">Logística B2B europea</li></ul>
+    <div class="stats">
+      <article><strong>2013</strong><span data-i18n="stat1">Fundación de la empresa</span></article>
+      <article><strong>2022</strong><span data-i18n="stat2">Actividad de transporte</span></article>
+      <article><strong>1–10</strong><span data-i18n="stat3">Soluciones de palés</span></article>
+      <article><strong>EU</strong><span data-i18n="stat4">Cobertura europea</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section about-section">
+  <div class="container split about-layout">
+    <div class="about-copy">
+      <p class="eyebrow" data-i18n="aboutEye">SOBRE EXPRESS CHARGE</p>
+      <h2 data-i18n="aboutTitle">Experiencia en carretera.</h2>
+      <span class="about-accent" aria-hidden="true"></span>
+      <p data-i18n="aboutP1">Express Charge es una empresa rumana especializada en el transporte exprés por carretera y la coordinación de transporte en Europa.</p>
+      <p data-i18n="aboutP2">Fundada en 2013 y activa en transporte internacional por carretera desde 2022, combinamos experiencia práctica con una visión a largo plazo de colaboraciones logísticas fiables.</p>
+      <p data-i18n="aboutP3">Actualmente coordinamos soluciones flexibles para envíos de 1 a 10 palés mediante nuestra capacidad propia y una red creciente de colaboradores de confianza.</p>
+      <div class="button-row">
+        <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button>
+        <a class="btn btn-outline" href="mailto:dispatch@expresscharge.ro" data-i18n="dispatch">Contactar con tráfico</a>
+      </div>
+    </div>
+    <div class="about-image-frame">
+      <img class="about-image" src="/images/about-van.jpg" loading="lazy" decoding="async" alt="Ilustración de Express Charge y logística europea">
+    </div>
+  </div>
+  <div class="about-highlights">
+    <div class="container about-highlights-grid">
+      <article><span class="highlight-icon">▣</span><div><strong>2013</strong><small data-i18n="aboutH1">Experiencia logística</small></div></article>
+      <article><span class="highlight-icon">▰</span><div><strong>1–10</strong><small data-i18n="aboutH2">Transporte flexible de palés</small></div></article>
+      <article><span class="highlight-icon">◎</span><div><strong>EU</strong><small data-i18n="aboutH3">Cobertura europea</small></div></article>
+      <article><span class="highlight-icon">◇</span><div><strong data-i18n="aboutH4Title">Colaboraciones fiables</strong><small data-i18n="aboutH4">Red de colaboradores en expansión</small></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted">
+  <div class="container">
+    <p class="eyebrow" data-i18n="journeyEye">NUESTRA TRAYECTORIA</p>
+    <h2 data-i18n="journeyTitle">Historia de la empresa</h2>
+    <div class="timeline">
+      <article><strong>2013</strong><h3 data-i18n="tl1t">Fundación de la empresa</h3><p data-i18n="tl1p">Express Charge SRL se fundó en Rumanía.</p></article>
+      <article><strong>2022</strong><h3 data-i18n="tl2t">Transporte internacional por carretera</h3><p data-i18n="tl2p">Comenzamos a operar en corredores europeos.</p></article>
+      <article><strong>2026</strong><h3 data-i18n="tl3t">Desarrollo de la coordinación logística</h3><p data-i18n="tl3p">Estamos ampliando nuestra red y nuestros servicios de coordinación.</p></article>
+      <article><strong data-i18n="future">Futuro</strong><h3 data-i18n="tl4t">Expansión logística europea</h3><p data-i18n="tl4p">Nuestra visión a largo plazo es una red europea de colaboradores logísticos de confianza.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <p class="eyebrow" data-i18n="servicesEye">NUESTROS SERVICIOS</p>
+    <h2 data-i18n="servicesTitle">Soluciones logísticas flexibles para envíos europeos.</h2>
+    <div class="cards">
+      <article><h3 data-i18n="s1t">Transporte exprés por carretera</h3><p data-i18n="s1p">Envíos urgentes y críticos en toda Europa.</p><button class="text-btn" data-open="quote" data-i18n="request">Solicitar presupuesto →</button></article>
+      <article><h3 data-i18n="s2t">Transporte dedicado</h3><p data-i18n="s2p">Vehículos dedicados sin transbordos innecesarios.</p><button class="text-btn" data-open="quote" data-i18n="request">Solicitar presupuesto →</button></article>
+      <article><h3 data-i18n="s3t">Coordinación logística</h3><p data-i18n="s3p">Selección de transportistas, coordinación, seguimiento y comunicación.</p><button class="text-btn" data-open="partner" data-i18n="partnerTalk">Hablar de colaboración →</button></article>
+      <article><h3 data-i18n="s4t">Soluciones de 1 a 10 palés</h3><p data-i18n="s4p">Capacidad adaptada al peso, dimensiones, ruta y urgencia.</p><button class="text-btn" data-open="quote" data-i18n="request">Solicitar presupuesto →</button></article>
+      <article><h3 data-i18n="s5t">Logística de tiempo crítico</h3><p data-i18n="s5p">Respuesta operativa rápida y actualizaciones proactivas del envío.</p><a class="text-btn" href="mailto:dispatch@expresscharge.ro" data-i18n="dispatchNow">Contactar con tráfico →</a></article>
+      <article><h3 data-i18n="s6t">Red de transportistas</h3><p data-i18n="s6p">Capacidad de transporte flexible mediante colaboradores seleccionados.</p><button class="text-btn" data-open="partner" data-i18n="becomePartner">Ser colaborador</button></article>
+    </div>
+  </div>
+</section>
+
+<section id="fleet" class="section fleet-section section-muted">
+  <div class="container">
+    <p class="eyebrow" data-i18n="fleetEye">NUESTROS VEHÍCULOS</p>
+    <h2 data-i18n="fleetTitle">La furgoneta adecuada para su envío urgente.</h2>
+    <p class="fleet-intro" data-i18n="fleetLead">Vehículos Mercedes-Benz Vito propios para envíos exprés dedicados, con motores Euro 6 y seguimiento GPS.</p>
+    <figure class="fleet-photo">
+      <img src="/images/express-charge-fleet.webp" width="1774" height="887" loading="lazy" decoding="async" alt="Ilustración de vehículos Vito, Sprinter y vehículos con lona rotulados de EXPRESS CHARGE">
+      <figcaption>Ilustración de los tipos de vehículos; no es una fotografía de la flota propia de la empresa.</figcaption>
+    </figure>
+    <div class="fleet-grid">
+      <article class="fleet-card"><span class="fleet-model">VITO / L2</span><h3 data-i18n="fleetLong">Mercedes-Benz Vito Largo</h3><strong data-i18n="fleetLongSpec">Hasta 2 europalés</strong><p data-i18n="fleetDedicated">Transporte dedicado · Euro 6 · GPS</p><button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button></article>
+      <article class="fleet-card"><span class="fleet-model">VITO / L3</span><h3 data-i18n="fleetExtra">Mercedes-Benz Vito Extralargo</h3><strong data-i18n="fleetExtraSpec">Hasta 3 europalés</strong><p data-i18n="fleetDedicated">Transporte dedicado · Euro 6 · GPS</p><button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button></article>
+    </div>
+    <p class="fleet-note" data-i18n="fleetNote">Las dimensiones de carga, la carga útil y la disponibilidad exactas se confirman para cada vehículo antes de reservar. Los envíos que requieren mayor capacidad se coordinan por separado.</p>
+  </div>
+</section>
+<section id="coverage" class="section section-dark coverage-section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow" data-i18n="coverageEye">NUESTRA COBERTURA EUROPEA</p>
+      <h2 data-i18n="coverageTitle">Conectamos. Entregamos. En toda Europa.</h2>
+      <p data-i18n="coverageP">Coordinamos el transporte en los principales corredores europeos con nuestros recursos y una red de colaboradores de confianza.</p>
+      <div class="country-grid" id="countryGrid">
+        <button type="button" data-country="Romania">Rumanía</button>
+        <button type="button" data-country="Germany">Alemania</button>
+        <button type="button" data-country="France">Francia</button>
+        <button type="button" data-country="Italy">Italia</button>
+        <button type="button" data-country="Spain">España</button>
+        <button type="button" data-country="Netherlands">Países Bajos</button>
+        <button type="button" data-country="Belgium">Bélgica</button>
+        <button type="button" data-country="Austria">Austria</button>
+        <button type="button" data-country="Poland">Polonia</button>
+        <button type="button" data-country="Czechia">Chequia</button>
+        <button type="button" data-country="Hungary">Hungría</button>
+        <button type="button" data-country="Bulgaria">Bulgaria</button>
+        <button type="button" data-country="Slovenia">Eslovenia</button>
+        <button type="button" data-country="Croatia">Croacia</button>
+        <button type="button" data-country="United Kingdom">Reino Unido</button>
+      </div>
+      <div id="countryInfo" class="country-info" aria-live="polite" data-i18n="mapHint">Seleccione un país o busque cualquier ciudad europea.</div>
+    </div>
+    <div class="map-panel">
+      <form id="mapSearchForm" class="map-search" role="search">
+        <label class="sr-only" for="mapSearch" data-i18n="mapSearchLabel">Buscar país o ciudad</label>
+        <input id="mapSearch" name="location" type="search" placeholder="Buscar país o ciudad…" autocomplete="off" data-i18n-placeholder="mapSearchPlaceholder">
+        <button class="btn btn-primary" type="submit" data-i18n="mapSearchButton">Buscar</button>
+      </form>
+      <div id="europeMap" class="interactive-map" aria-label="Mapa interactivo de Europa"></div>
+      <p class="map-note" data-i18n="mapNote">Amplíe, desplace, busque o haga clic en el mapa para identificar un lugar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="partners" class="section">
+  <div class="container split reverse-mobile">
+    <img class="feature-image" src="/images/partnership.jpg" loading="lazy" decoding="async" alt="Ilustración de colaboración logística">
+    <div>
+      <p class="eyebrow" data-i18n="partnersEye">COLABORACIONES A LARGO PLAZO</p>
+      <h2 data-i18n="partnersTitle">No solo buscamos cargas. Ofrecemos soluciones logísticas.</h2>
+      <p data-i18n="partnersP">Construimos relaciones transparentes, fiables y duraderas con clientes, transitarios y colaboradores de transporte en toda Europa.</p>
+      <ul class="checklist">
+        <li data-i18n="p1">Experiencia operativa propia</li>
+        <li data-i18n="p2">Red creciente de operadores de furgonetas seleccionados</li>
+        <li data-i18n="p3">Enfoque en transporte dedicado, exprés y crítico</li>
+        <li data-i18n="p4">Comunicación directa e incorporación estructurada</li>
+      </ul>
+      <button class="btn btn-primary" data-open="partner" data-i18n="becomePartner">Ser colaborador</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow" data-i18n="contactEye">CONTACTO</p>
+      <h2 data-i18n="contactTitle">¿Cómo podemos ayudarle?</h2>
+      <p data-i18n="contactP">Nuestro equipo está preparado para atender sus necesidades de transporte, colaboración o gestión de tráfico.</p>
+      <div class="contact-list">
+        <a href="tel:+40735977252"><span data-i18n="phoneRomania">Rumanía</span>: +40 735 977 252</a>
+        <a href="tel:+34612418977"><span data-i18n="phoneSpain">España</span>: +34 612 418 977</a>
+        <a href="mailto:transport@expresscharge.ro">transport@expresscharge.ro</a>
+        <a href="mailto:office@expresscharge.ro">office@expresscharge.ro</a>
+        <a href="mailto:dispatch@expresscharge.ro">dispatch@expresscharge.ro</a>
+        <span data-i18n="city">Bucarest, Rumanía</span>
+      </div>
+      <div class="button-row">
+        <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button>
+        <a class="btn btn-whatsapp" href="https://wa.me/40735977252" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn btn-outline dark" data-open="track" data-i18n="track">Consultar estado del envío</button>
+      </div>
+    </div>
+    <div class="contact-image-frame"><img class="contact-image" src="/images/contact-hero.jpg" loading="lazy" decoding="async" alt="Ilustración de contacto Express Charge"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <img src="/images/logo.png" alt="Express Charge logo">
+
+    <p>
+      EXPRESS CHARGE SRL<br>
+      <span data-i18n="footerTag">Movemos Europa juntos</span>
+    </p>
+
+    <p>
+      © <span id="year"></span> EXPRESS CHARGE SRL.
+      <span data-i18n="allRightsReserved">Todos los derechos reservados.</span>
+    </p>
+
+    <p class="footer-legal-links">
+      <a href="/privacy-policy">
+        <span data-i18n="privacyPolicy">Política de privacidad</span>
+      </a>
+      <span aria-hidden="true"> · </span>
+
+      <a href="/cookie-policy">
+        <span data-i18n="cookiePolicy">Política de cookies</span>
+      </a>
+      <span aria-hidden="true"> · </span>
+
+      <a href="/terms-and-conditions">
+        <span data-i18n="termsConditions">Términos y condiciones</span>
+      </a>
+    <br><small>Documentos legales disponibles en inglés y rumano.</small></p>
+  </div>
+</footer>
+<div class="mobile-contact" aria-label="Contact"><a href="tel:+40735977252" data-i18n="callLocal">Llamar RO</a><a href="tel:+34612418977" data-i18n="callES">Llamar ES</a><a href="https://wa.me/40735977252" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-open="quote" data-i18n="getQuote">Solicitar presupuesto</button></div>
+
+<div class="modal" id="quoteModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+    <button class="modal-close" data-close aria-label="Cerrar">×</button>
+    <h2 id="quoteTitle" data-i18n="quoteTitle">Solicitar presupuesto de transporte</h2>
+    <form id="quoteForm">
+      <p class="form-help" data-i18n="formHelp">Indique el trayecto, los datos de carga y el plazo de entrega. Se abrirá un correo preparado en su aplicación de correo; no se enviará automáticamente.</p>
+      <div class="form-grid">
+        <label><span data-i18n="company">Empresa</span><input name="company" autocomplete="organization" required></label>
+        <label><span data-i18n="contactData">Correo electrónico / teléfono</span><input name="contact" autocomplete="off" required></label>
+        <label><span data-i18n="origin">Lugar de recogida</span><input name="origin" required></label>
+        <label><span data-i18n="destination">Lugar de entrega</span><input name="destination" required></label>
+        <label><span data-i18n="date">Fecha de recogida (opcional en solicitudes urgentes)</span><input type="date" name="date"></label>
+        <label><span data-i18n="deadline">Plazo / hora límite de entrega</span><input name="deadline" data-i18n-placeholder="deadlineHint" placeholder="p. ej. urgente, mañana antes de las 10:00" required></label>
+        <label><span data-i18n="pallets">Número de palés (si procede)</span><input type="number" name="pallets" min="0" max="99"></label>
+        <label><span data-i18n="weight">Peso (kg)</span><input type="number" name="weight" min="1" required></label>
+        <label class="wide"><span data-i18n="goods">Mercancía, dimensiones exactas y requisitos especiales</span><textarea name="goods" rows="4" data-i18n-placeholder="goodsHint" placeholder="p. ej. 2 paquetes, 120 × 80 × 100 cm cada uno" required></textarea></label>
+      </div>
+      <p class="form-privacy-note">
+  <span data-i18n="quotePrivacyText">La información facilitada se utilizará para revisar su solicitud, preparar un presupuesto y realizar las gestiones precontractuales solicitadas. Consulte más información en nuestra</span>
+  <a href="/privacy-policy" data-i18n="privacyPolicy">Política de privacidad</a>.
+</p>
+      <button class="btn btn-primary" type="submit" data-i18n="sendQuote">Preparar solicitud por correo</button><p class="form-help" data-i18n="emailHelp">¿No tiene aplicación de correo? Escriba a transport@expresscharge.ro o llame a tráfico.</p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="partnerModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="partnerTitle">
+    <button class="modal-close" data-close aria-label="Cerrar">×</button>
+    <h2 id="partnerTitle" data-i18n="partnerTitle">Sea colaborador de Express Charge</h2>
+    <form id="partnerForm">
+      <div class="form-grid">
+        <label><span data-i18n="company">Empresa</span><input name="company" required></label>
+        <label><span data-i18n="country">País</span><input name="country" required></label>
+        <label><span data-i18n="contactData">Correo electrónico / teléfono</span><input name="contact" required></label>
+        <label><span data-i18n="fleet">Flota / servicios</span><input name="fleet" required></label>
+        <label class="wide"><span data-i18n="message">Mensaje de colaboración</span><textarea name="message" rows="5" required></textarea></label>
+      </div>
+      <p class="form-privacy-note">
+  <span data-i18n="partnerPrivacyText">La información facilitada se utilizará para revisar su solicitud de colaboración, realizar una evaluación inicial de elegibilidad y comunicarnos sobre una posible cooperación. Consulte más información en nuestra</span>
+  <a href="/privacy-policy" data-i18n="privacyPolicy">Política de privacidad</a>.
+</p>
+      <button class="btn btn-primary" type="submit" data-i18n="sendPartner">Preparar correo de colaboración</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="trackModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="trackTitle">
+    <button class="modal-close" data-close aria-label="Cerrar">×</button>
+    <h2 id="trackTitle" data-i18n="trackTitle">Solicitar estado del envío</h2>
+    <form id="trackForm">
+      <label><span data-i18n="reference">Referencia del envío / CMR</span><input name="reference" required></label>
+      <label><span data-i18n="contactData">Correo electrónico / teléfono</span><input name="contact" required></label>
+      <button class="btn btn-primary" type="submit" data-i18n="sendTrack">Preparar correo de seguimiento</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>
