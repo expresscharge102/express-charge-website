@@ -38,3 +38,13 @@ function initMap(){if(typeof L==='undefined'){info.textContent=mapText[5];return
 document.getElementById('mapSearchForm').addEventListener('submit',async e=>{e.preventDefault();const q=document.getElementById('mapSearch').value.trim();if(!q)return;if(!map){info.textContent=mapText[5];return;}info.textContent=mapText[2];try{const r=await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&accept-language=${lang}&q=${encodeURIComponent(q)}`);const result=(await r.json())[0];if(!result)throw new Error('not found');const lat=Number(result.lat),lon=Number(result.lon);if(searchMarker)searchMarker.remove();searchMarker=L.marker([lat,lon]).addTo(map).bindPopup(popupHtml(result.display_name,locationText(result.display_name))).openPopup();map.flyTo([lat,lon],result.type==='country'?6:11,{duration:1.1});info.textContent=result.display_name}catch{info.textContent=mapText[3]}});
 window.addEventListener('load',initMap);
 document.getElementById('year').textContent=new Date().getFullYear();
+
+/* Localized manual playback control for the platform ticker. */
+document.querySelectorAll('.platform-toggle').forEach(button=>{
+ const band=button.closest('.platform-band');
+ button.addEventListener('click',()=>{
+  const paused=band.classList.toggle('is-paused');
+  button.setAttribute('aria-pressed',String(paused));
+  button.textContent=paused?button.dataset.resume:button.dataset.pause;
+ });
+});
