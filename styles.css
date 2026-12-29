@@ -63,3 +63,20 @@
 /* Branded illustrative fleet overview */
 .fleet-photo{margin:28px 0 34px;border-radius:16px;overflow:hidden;background:#fff;border:1px solid #d5e0e8;box-shadow:0 10px 24px #061d3614}.fleet-photo img{display:block;width:100%;height:auto}.fleet-photo figcaption{padding:9px 14px;font-size:13px;line-height:1.45;color:#43586b;background:#fff}
 @media(max-width:620px){.fleet-photo{margin:22px 0 25px;border-radius:10px}.fleet-photo figcaption{padding:8px 11px;font-size:12px}}
+
+/* European transport platforms – lightweight, accessible ticker */
+.platform-band{position:relative;padding:36px 0 42px;background:#0a233a;color:#fff;border-top:3px solid #86c541}
+.platform-header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}
+.platform-header h2{color:#fff;font-size:clamp(21px,2.4vw,31px);line-height:1.2;letter-spacing:-.02em;margin:0 0 6px}
+.platform-header p{margin:0;color:#c4d2df;font-size:14px;line-height:1.45}
+.platform-toggle{flex:0 0 auto;min-width:76px;padding:8px 13px;border:1px solid #597184;border-radius:7px;background:transparent;color:#e4edf4;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.platform-toggle:hover{border-color:#a6d966;color:#a6d966}.platform-toggle:focus-visible{outline:2px solid #a6d966;outline-offset:3px}
+.platform-viewport{overflow:hidden;mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
+.platform-track{display:flex;width:max-content;will-change:transform;animation:platform-scroll 42s linear infinite}
+.platform-group{display:flex;flex:0 0 auto;align-items:center;gap:14px;list-style:none;padding:0 14px 0 0;margin:0}
+.platform-item{display:flex;align-items:center;justify-content:center;min-height:75px;min-width:155px;padding:15px 26px;background:#16334b;border:1px solid #365166;border-radius:10px;font-weight:800;font-size:clamp(19px,2vw,24px);letter-spacing:-.035em;color:#f5f8fa;white-space:nowrap;box-shadow:0 3px 12px #03162222}
+.platform-item::before{content:'';width:5px;height:24px;border-radius:3px;background:#86c541;margin-right:12px}
+.platform-band.is-paused .platform-track,.platform-viewport:hover .platform-track{animation-play-state:paused}
+@keyframes platform-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:620px){.platform-band{padding:27px 0 30px}.platform-header{gap:12px;align-items:flex-start;margin-bottom:17px}.platform-header p{font-size:13px}.platform-item{min-height:64px;min-width:130px;padding:13px 20px;font-size:19px}}
+@media(prefers-reduced-motion:reduce){.platform-toggle{display:none}.platform-viewport{mask-image:none;padding:0 20px}.platform-track{animation:none;width:auto;will-change:auto}.platform-group{flex:1;flex-wrap:wrap;justify-content:center;padding:0}.platform-group[aria-hidden="true"]{display:none}.platform-item{min-width:0}}
