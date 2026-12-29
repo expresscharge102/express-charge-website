@@ -3,25 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="EXPRESS CHARGE SRL provides dedicated, express and time-critical road transport and freight forwarding solutions across Western and Eastern Europe.">
+  <meta name="description" content="Dedicated B2B express and time-critical road transport across Europe. Mercedes-Benz Vito vans, GPS tracking and coordinated 1–10 pallet solutions.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://expresscharge.ro/">
-  <title>EXPRESS CHARGE SRL | European Express Transport &amp; Freight Forwarding</title>
+  <link rel="alternate" hreflang="en" href="https://expresscharge.ro/">
+  <link rel="alternate" hreflang="ro" href="https://expresscharge.ro/ro">
+  <link rel="alternate" hreflang="de" href="https://expresscharge.ro/de">
+  <link rel="alternate" hreflang="fr" href="https://expresscharge.ro/fr">
+  <link rel="alternate" hreflang="es" href="https://expresscharge.ro/es">
+  <link rel="alternate" hreflang="x-default" href="https://expresscharge.ro/">
+  <title>EXPRESS CHARGE SRL | European Express &amp; Dedicated Road Transport</title>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EXPRESS CHARGE SRL">
-  <meta property="og:title" content="EXPRESS CHARGE SRL | European Express Transport &amp; Freight Forwarding">
-  <meta property="og:description" content="Dedicated, express and time-critical road transport solutions across Western and Eastern Europe, from 1 to 10 pallets.">
+  <meta property="og:title" content="EXPRESS CHARGE SRL | European Express &amp; Dedicated Road Transport">
+  <meta property="og:description" content="Dedicated B2B express and time-critical road transport across Europe. Mercedes-Benz Vito vans, GPS tracking and coordinated 1–10 pallet solutions.">
   <meta property="og:url" content="https://expresscharge.ro/">
   <meta property="og:image" content="https://expresscharge.ro/images/about-van.jpg">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="ro_RO">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="EXPRESS CHARGE SRL | European Express Transport">
-  <meta name="twitter:description" content="Dedicated, express and time-critical road transport solutions across Europe.">
+  <meta name="twitter:title" content="EXPRESS CHARGE SRL | European Express &amp; Dedicated Road Transport">
+  <meta name="twitter:description" content="Dedicated B2B express and time-critical road transport across Europe. Mercedes-Benz Vito vans, GPS tracking and coordinated 1–10 pallet solutions.">
   <meta name="twitter:image" content="https://expresscharge.ro/images/about-van.jpg">
-  <link rel="icon" href="images/logo.png">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="preload" href="/images/hero-van.jpg" as="image">
 
   <script type="application/ld+json">
   {
@@ -70,43 +80,42 @@
   }
   </script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
-  <script src="script.js" defer></script>
+  <script src="/script.js" defer></script>
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="#home"><img src="images/logo.png" alt="Express Charge logo"></a>
+  <a class="brand" href="#home"><img src="/images/logo.png" alt="Express Charge logo"></a>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
   <nav id="mainNav" class="main-nav" aria-label="Main navigation">
     <a href="#home" data-i18n="home">Home</a>
     <a href="#about" data-i18n="about">About Us</a>
     <a href="#services" data-i18n="services">Services</a>
+    <a href="#fleet" data-i18n="fleetNav">Fleet</a>
     <a href="#coverage" data-i18n="coverage">Coverage</a>
     <a href="#partners" data-i18n="partners">Partners</a>
     <a href="#contact" data-i18n="contact">Contact</a>
   </nav>
   <div class="header-actions">
-    <div class="language-switch" aria-label="Language selector">
-      <button id="langEn" class="lang active" type="button">EN</button>
-      <span>/</span>
-      <button id="langRo" class="lang" type="button">RO</button>
-    </div>
+    <details class="language-menu"><summary aria-label="Choose language">EN ▾</summary><div class="language-options"><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/ro" lang="ro" hreflang="ro">Română</a><a href="/de" lang="de" hreflang="de">Deutsch</a><a href="/fr" lang="fr" hreflang="fr">Français</a><a href="/es" lang="es" hreflang="es">Español</a></div></details>
     <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Get a Quote</button>
   </div>
 </header>
 
 <main>
 <section id="home" class="hero section-dark">
-  <div class="hero-bg" role="img" aria-label="Express Charge van on European road"></div>
+  <div class="hero-bg" role="img" aria-label="Express Charge transport illustration"></div>
   <div class="container hero-content">
     <p class="eyebrow" data-i18n="heroEye">EUROPEAN EXPRESS LOGISTICS</p>
-    <h1><span data-i18n="heroTitle1">Reliable transport.</span><br><strong data-i18n="heroTitle2">Across Europe.</strong></h1>
-    <p class="lead" data-i18n="heroLead">Express road transport and freight forwarding solutions for urgent, dedicated and planned shipments from 1 to 10 pallets.</p>
+    <h1><span data-i18n="heroTitle1">Urgent freight. Dedicated transport.</span><br><strong data-i18n="heroTitle2">Across Europe.</strong></h1>
+    <p class="lead" data-i18n="heroLead">B2B express and time-critical road transport. Direct vehicle solutions for urgent shipments, with coordinated capacity for 1–10 pallets.</p>
     <div class="button-row">
       <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Get a Quote</button>
+      <a class="btn btn-outline hero-call" href="tel:+40735977252" data-i18n="urgentCall">Call dispatch</a>
       <a class="btn btn-whatsapp" href="https://wa.me/40735977252?text=Hello%20Express%20Charge%2C%20I%20would%20like%20a%20transport%20quotation." target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp Dispatch</a>
     </div>
+    <ul class="hero-proof"><li data-i18n="proof1">Direct, dedicated transport</li><li data-i18n="proof2">GPS tracking</li><li data-i18n="proof3">European B2B logistics</li></ul>
     <div class="stats">
       <article><strong>2013</strong><span data-i18n="stat1">Company established</span></article>
       <article><strong>2022</strong><span data-i18n="stat2">Transport activity</span></article>
@@ -131,7 +140,7 @@
       </div>
     </div>
     <div class="about-image-frame">
-      <img class="about-image" src="images/about-van.jpg" alt="Express Charge van and European logistics network">
+      <img class="about-image" src="/images/about-van.jpg" loading="lazy" decoding="async" alt="Illustration of Express Charge transport and European logistics">
     </div>
   </div>
   <div class="about-highlights">
@@ -172,6 +181,18 @@
   </div>
 </section>
 
+<section id="fleet" class="section fleet-section section-muted">
+  <div class="container">
+    <p class="eyebrow" data-i18n="fleetEye">OUR VEHICLES</p>
+    <h2 data-i18n="fleetTitle">The right van for your urgent shipment.</h2>
+    <p class="fleet-intro" data-i18n="fleetLead">Own Mercedes-Benz Vito vehicles for dedicated express shipments, with Euro 6 engines and GPS tracking.</p>
+    <div class="fleet-grid">
+      <article class="fleet-card"><span class="fleet-model">VITO / L2</span><h3 data-i18n="fleetLong">Mercedes-Benz Vito Long</h3><strong data-i18n="fleetLongSpec">Up to 2 Euro pallets</strong><p data-i18n="fleetDedicated">Dedicated vehicle · Euro 6 · GPS</p><button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Get a Quote</button></article>
+      <article class="fleet-card"><span class="fleet-model">VITO / L3</span><h3 data-i18n="fleetExtra">Mercedes-Benz Vito Extra Long</h3><strong data-i18n="fleetExtraSpec">Up to 3 Euro pallets</strong><p data-i18n="fleetDedicated">Dedicated vehicle · Euro 6 · GPS</p><button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Get a Quote</button></article>
+    </div>
+    <p class="fleet-note" data-i18n="fleetNote">Exact loading dimensions, payload and availability are confirmed for each vehicle before booking. Shipments requiring greater capacity are coordinated separately.</p>
+  </div>
+</section>
 <section id="coverage" class="section section-dark coverage-section">
   <div class="container split">
     <div>
@@ -211,18 +232,18 @@
 
 <section id="partners" class="section">
   <div class="container split reverse-mobile">
-    <img class="feature-image" src="images/partnership.jpg" alt="Express Charge logistics partnership">
+    <img class="feature-image" src="/images/partnership.jpg" loading="lazy" decoding="async" alt="Express Charge logistics partnership illustration">
     <div>
       <p class="eyebrow" data-i18n="partnersEye">LONG-TERM PARTNERSHIPS</p>
       <h2 data-i18n="partnersTitle">We do not simply look for loads. We offer logistics solutions.</h2>
       <p data-i18n="partnersP">We build transparent, reliable and long-term relationships with customers, freight forwarders and transport partners throughout Europe.</p>
       <ul class="checklist">
         <li data-i18n="p1">Own operational transport experience</li>
-        <li data-i18n="p2">A network of 300–400 collaborating van operators</li>
+        <li data-i18n="p2">Growing network of selected van operators</li>
         <li data-i18n="p3">Dedicated, express and time-critical mindset</li>
         <li data-i18n="p4">Direct communication and structured onboarding</li>
       </ul>
-      <button class="btn btn-primary" data-open="partner" data-i18n="becomePartner">Become Our Partner</button>
+      <button class="btn btn-primary" data-open="partner" data-i18n="becomePartner">Become our partner →</button>
     </div>
   </div>
 </section>
@@ -239,7 +260,7 @@
         <a href="mailto:transport@expresscharge.ro">transport@expresscharge.ro</a>
         <a href="mailto:office@expresscharge.ro">office@expresscharge.ro</a>
         <a href="mailto:dispatch@expresscharge.ro">dispatch@expresscharge.ro</a>
-        <span>Bucharest, Romania</span>
+        <span data-i18n="city">Bucharest, Romania</span>
       </div>
       <div class="button-row">
         <button class="btn btn-primary" data-open="quote" data-i18n="getQuote">Get a Quote</button>
@@ -247,14 +268,14 @@
         <button class="btn btn-outline dark" data-open="track" data-i18n="track">Track Your Shipment</button>
       </div>
     </div>
-    <div class="contact-image-frame"><img class="contact-image" src="images/contact-hero.jpg" alt="Contact Express Charge"></div>
+    <div class="contact-image-frame"><img class="contact-image" src="/images/contact-hero.jpg" loading="lazy" decoding="async" alt="Express Charge contact illustration"></div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="container footer-grid">
-    <img src="images/logo.png" alt="Express Charge logo">
+    <img src="/images/logo.png" alt="Express Charge logo">
 
     <p>
       EXPRESS CHARGE SRL<br>
@@ -267,45 +288,46 @@
     </p>
 
     <p class="footer-legal-links">
-      <a href="privacy-policy.html">
+      <a href="/privacy-policy">
         <span data-i18n="privacyPolicy">Privacy Policy</span>
       </a>
       <span aria-hidden="true"> · </span>
 
-      <a href="cookie-policy.html">
+      <a href="/cookie-policy">
         <span data-i18n="cookiePolicy">Cookie Policy</span>
       </a>
       <span aria-hidden="true"> · </span>
 
-      <a href="terms-and-conditions.html">
+      <a href="/terms-and-conditions">
         <span data-i18n="termsConditions">Terms and Conditions</span>
       </a>
-    </p>
+    <br><small>Legal documents available in English and Romanian.</small></p>
   </div>
 </footer>
+<div class="mobile-contact" aria-label="Contact"><a href="tel:+40735977252" data-i18n="callLocal">Call RO</a><a href="tel:+34612418977" data-i18n="callES">Call ES</a><a href="https://wa.me/40735977252" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-open="quote" data-i18n="getQuote">Get a Quote</button></div>
 
 <div class="modal" id="quoteModal" hidden>
   <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
     <button class="modal-close" data-close aria-label="Close">×</button>
     <h2 id="quoteTitle" data-i18n="quoteTitle">Request a transport quotation</h2>
     <form id="quoteForm">
+      <p class="form-help" data-i18n="formHelp">Enter your route, loading details and delivery deadline. This opens a prepared email in your own email app; it does not send automatically.</p>
       <div class="form-grid">
-        <label><span data-i18n="company">Company</span><input name="company" required></label>
-        <label><span data-i18n="contactData">Email / phone</span><input name="contact" required></label>
+        <label><span data-i18n="company">Company</span><input name="company" autocomplete="organization" required></label>
+        <label><span data-i18n="contactData">Email / phone</span><input name="contact" autocomplete="off" required></label>
         <label><span data-i18n="origin">Loading location</span><input name="origin" required></label>
         <label><span data-i18n="destination">Delivery location</span><input name="destination" required></label>
-        <label><span data-i18n="date">Loading date</span><input type="date" name="date" required></label>
-        <label><span data-i18n="pallets">Pallets</span><input type="number" name="pallets" min="1" max="99" required></label>
+        <label><span data-i18n="date">Loading date (optional for urgent requests)</span><input type="date" name="date"></label>
+        <label><span data-i18n="deadline">Delivery deadline / time requirement</span><input name="deadline" data-i18n-placeholder="deadlineHint" placeholder="e.g. ASAP, tomorrow by 10:00" required></label>
+        <label><span data-i18n="pallets">Pallet count (if applicable)</span><input type="number" name="pallets" min="0" max="99"></label>
         <label><span data-i18n="weight">Weight (kg)</span><input type="number" name="weight" min="1" required></label>
-        <label class="wide"><span data-i18n="goods">Goods, dimensions and notes</span><textarea name="goods" rows="4" required></textarea></label>
+        <label class="wide"><span data-i18n="goods">Goods, exact dimensions and special requirements</span><textarea name="goods" rows="4" data-i18n-placeholder="goodsHint" placeholder="e.g. 2 packages, 120 × 80 × 100 cm each" required></textarea></label>
       </div>
       <p class="form-privacy-note">
-  <span data-i18n="quotePrivacyText">
-    The information provided will be used to review your request, prepare a quotation and carry out the requested pre-contractual steps. Further information is available in our
-  </span>
-  <a href="privacy-policy.html" data-i18n="privacyPolicy">Privacy Policy</a>.
+  <span data-i18n="quotePrivacyText">The information provided will be used to review your request, prepare a quotation and carry out the requested pre-contractual steps. Further information is available in our</span>
+  <a href="/privacy-policy" data-i18n="privacyPolicy">Privacy Policy</a>.
 </p>
-      <button class="btn btn-primary" type="submit" data-i18n="sendQuote">Prepare email request</button>
+      <button class="btn btn-primary" type="submit" data-i18n="sendQuote">Prepare email request</button><p class="form-help" data-i18n="emailHelp">No email app? Contact transport@expresscharge.ro or call dispatch.</p>
     </form>
   </div>
 </div>
@@ -323,10 +345,8 @@
         <label class="wide"><span data-i18n="message">Partnership message</span><textarea name="message" rows="5" required></textarea></label>
       </div>
       <p class="form-privacy-note">
-  <span data-i18n="partnerPrivacyText">
-    The information provided will be used to review your partnership request, perform an initial eligibility assessment and communicate regarding a potential cooperation. Further information is available in our
-  </span>
-  <a href="privacy-policy.html" data-i18n="privacyPolicy">Privacy Policy</a>.
+  <span data-i18n="partnerPrivacyText">The information provided will be used to review your partnership request, perform an initial eligibility assessment and communicate regarding a potential cooperation. Further information is available in our</span>
+  <a href="/privacy-policy" data-i18n="privacyPolicy">Privacy Policy</a>.
 </p>
       <button class="btn btn-primary" type="submit" data-i18n="sendPartner">Prepare partnership email</button>
     </form>
